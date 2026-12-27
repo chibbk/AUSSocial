@@ -109,7 +109,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (66,'Karim','karim@aus.edu','03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4','I am Karim, hello!','2025-11-27 18:18:47'),(67,'Ahmed','ahmed@aus.edu','03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',NULL,'2025-11-27 18:19:53'),(70,'Newuser','chub@aus.edu','aedec0d0ca66f380aed5fa5634c513c1bdfedc50ff2d734104809ddbc8b82295',NULL,'2025-11-27 18:34:30'),(72,'Chihab','chihabbbenkhadra@aus.edu','03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4','Wowie','2025-11-27 18:45:40');
+INSERT INTO `users` VALUES (66,'student1','sample.student1@aus.edu','9ab807c9b3bbb40efa327e625d0f891876f12cc59f2e3466ed3a36318e68c7a9','I am a sample user, hello!','2025-11-27 18:18:47'),(67,'student2','sample.student2@aus.edu','9ab807c9b3bbb40efa327e625d0f891876f12cc59f2e3466ed3a36318e68c7a9',NULL,'2025-11-27 18:19:53'),(70,'student3','sample.student3@aus.edu','9ab807c9b3bbb40efa327e625d0f891876f12cc59f2e3466ed3a36318e68c7a9',NULL,'2025-11-27 18:34:30'),(72,'student4','sample.student4@aus.edu','9ab807c9b3bbb40efa327e625d0f891876f12cc59f2e3466ed3a36318e68c7a9','Wowie','2025-11-27 18:45:40');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
